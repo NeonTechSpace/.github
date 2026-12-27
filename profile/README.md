@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://git.cafe/neontechspace"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/git.cafe-neontechspace-9333ea.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=git.cafe&amp;labelColor=111827&amp;color=9333ea&amp;mode=dark"><img src="https://shieldcn.dev/badge/git.cafe-neontechspace-9333ea.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=git.cafe&amp;labelColor=111827&amp;color=9333ea&amp;mode=light" alt="NeonTechSpace on git.cafe"></picture></a>
+  <a href="https://fluxer.gg/3mLzbf87"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Fluxer-Join%20NeonSpace-0891b2.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=Fluxer&amp;labelColor=111827&amp;color=0891b2&amp;logo=fluxer&amp;mode=dark"><img src="https://shieldcn.dev/badge/Fluxer-Join%20NeonSpace-0891b2.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=Fluxer&amp;labelColor=111827&amp;color=0891b2&amp;logo=fluxer&amp;mode=light" alt="Join NeonSpace, the community on Fluxer"></picture></a>
   <a href="https://github.com/sponsors/Neonsy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Sponsor-Neonsy-db2777.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=Sponsor&amp;labelColor=111827&amp;color=db2777&amp;logo=github&amp;mode=dark"><img src="https://shieldcn.dev/badge/Sponsor-Neonsy-db2777.svg?variant=branded&amp;split=true&amp;size=sm&amp;label=Sponsor&amp;labelColor=111827&amp;color=db2777&amp;logo=github&amp;mode=light" alt="Sponsor Neonsy on GitHub"></picture></a>
 </p>
 
@@ -11,6 +12,11 @@
 > **Find NeonTechSpace on [git.cafe/neontechspace](https://git.cafe/neontechspace)**
 >
 > Browse repositories, track issues, and follow active development on the git.cafe organization page
+
+> [!TIP]
+> **[NeonSpace](https://fluxer.gg/3mLzbf87) is the Fluxer server behind these projects**
+>
+> Ask for help, show a bot you built, or find people to play with
 
 ## Public projects
 
