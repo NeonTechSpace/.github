@@ -14,7 +14,7 @@
 > Browse repositories, track issues, and follow active development on the git.cafe organization page
 
 > [!TIP]
-> **[NeonSpace](https://fluxer.gg/3mLzbf87) is the Fluxer server behind these projects**
+> **[NeonSpace](https://fluxer.gg/3mLzbf87) is the home of these projects on Fluxer**
 >
 > Ask for help, show a bot you built, or find people to play with
 
